@@ -1,44 +1,53 @@
 <!DOCTYPE html>
-
 <html>
-  <head>
+
+<head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <title>STUDENTS MASTERLIST</title>
-    <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="main.css">
-  </head>
-  <body>
 
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
 
     <header>
-      <div class="header">
-        <h1 class="title">STUDENTS MASTERLIST ATTENDANCE</h1>
-      </div>
+        <div class="header">
+            <h1 class="title">STUDENTS MASTERLIST ATTENDANCE</h1>
+        </div>
     </header>
-
 
     <main>
 
+        <div class="userSetUp">
+            <input type="text" class="inputName" maxlength="20" minlength="1" required>
+            <button class="addUser">ADD</button>
+        </div>
 
-      <div class="userSetUp">
-        <input type="text" class="inputName" maxlength="20" minlength="10" required>
-        <button class="addUser">ADD</button>
-      </div>
+        <div class="userList">
 
+            <div class="userItem">
+                <h2 class="userText">Carl</h2>
+                <button class="removeBtn">REMOVE</button>
+            </div>
 
-      <div class="userList">
-        <h1 class="userText" id="user">
-          carl
-        </h1>
-        
-      </div>
-      
+            <div class="userItem">
+                <h2 class="userText">James</h2>
+                <button class="removeBtn">REMOVE</button>
+            </div>
+
+        </div>
+
     </main>
-    <script src="main.js" async defer></script>
-  </body>
+
+    <script src="main.js"></script>
+
+</body>
+
 </html>
