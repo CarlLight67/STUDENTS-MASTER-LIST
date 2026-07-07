@@ -70,32 +70,32 @@ h1 {
     height: 2.5rem;
     width: 5rem;
     border-radius: 5px;
-    box-shadow: 0 2px 10px 4px rgba(41, 20, 20, 0.616);
     outline: none;
     flex-shrink: 0;
 }
 
 .userList {
-    border: 2px solid hsla(48, 87%, 75%, 0.658);
+    border: 2px solid hsl(96, 100%, 50%);
     margin: 0 2vh 2vh;
     height: calc(100vh - 160px);
     border-radius: 10px;
     overflow-y: auto;
+    background-color: hsla(0, 0%, 0%, 0.295);
+
+    box-shadow: 0 0px 20px 2px rgb(255, 0, 0);
 }
 
 .userItem {
     display: flex;
     align-items: center;
     justify-content: space-between;
-
     padding: 1rem 1.5rem;
-
-    border-bottom: 4px solid rgb(29, 16, 14);
+    border-bottom: 4px solid rgb(145, 255, 0);
 }
-
 .userText {
-    color: rgb(240, 232, 222);
+    color: rgb(253, 253, 253);
     margin: 0;
+    font-weight: bolder ;
 }
 
 .removeBtn {
